@@ -81,7 +81,7 @@ An AI-powered healthcare appointment management platform.
 
 <!-- Replace with your actual repository URL -->
 
-[🔗 View Project](YOUR_SMARTHEALTHCARE_REPO_URL)
+[🔗 View Project](https://smart-health-care-system-u3bv.vercel.app/doctors)
 
 </td>
 <td width="50%" valign="top">
@@ -105,7 +105,7 @@ A full-stack Applicant Tracking System and job portal.
 
 <!-- Replace with your actual repository URL -->
 
-[🔗 View Project](YOUR_HIRESPHERE_REPO_URL)
+[🔗 View Project](https://job-portal-tan-nu.vercel.app/)
 
 </td>
 </tr>
