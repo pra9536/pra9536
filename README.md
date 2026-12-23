@@ -89,7 +89,7 @@ An AI-powered healthcare appointment management platform.
 ### 💼 HireSphere
 
 A full-stack Applicant Tracking System and job portal.
-/
+\
 
 **Key Features**
 
