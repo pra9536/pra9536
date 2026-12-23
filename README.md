@@ -1,5 +1,5 @@
 <p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003B55,100:00D2FF&height=220&section=header&text=%3CPrateek%20Yadav%20/%3E&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Building%20Scalable%20Software%20%7C%20Java%20Full%20Stack%20Developer&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:050505,50:003B55,100:00D2FF\&height=220\&section=header\&text=%3CPrateek%20Yadav%20/%3E\&fontSize=65\&fontColor=ffffff\&animation=twinkling\&fontAlignY=38\&desc=Building%20Scalable%20Software%20%7C%20Java%20Full%20Stack%20Developer\&descAlignY=60\&descSize=17)" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=1a1a1a&secondaryColor=00d2ff&height=200&section=header&text=%3CPrateek%20Yadav%20/%3E&fontSize=70&fontColor=ffffff&animation=twinkling" width="100%" />
 </p>
 
 <div align="center">
@@ -182,25 +182,17 @@ A full-stack Applicant Tracking System and job portal.
 
 ## 🤝 Connect With Me
 
-<div align="center">
+<br>
 
-<a href="mailto\:prateek246729\@gmail.com"> <img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> </a>
+<p align="center">
+<a href="https://www.linkedin.com/in/prateek-yadav-2616a6257/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="35" /></a>
+<a href="https://leetcode.com/u/Prateek9536/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="35" /></a>
+<a href="https://www.geeksforgeeks.org/profile/prateek9536" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" width="35" /></a>
+<a href="https://x.com/Prateek41863008" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="35" /></a>
+<a href="https://www.instagram.com/prateek___yadav____/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="35" /></a>
+</p>
 
-<a href="[https://www.linkedin.com/in/prateek-yadav-2616a6257/](https://www.linkedin.com/in/prateek-yadav-2616a6257/)"> <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> </a>
-
-<a href="[https://leetcode.com/u/Prateek9536/](https://leetcode.com/u/Prateek9536/)"> <img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/> </a>
-
-<a href="[https://www.geeksforgeeks.org/profile/prateek9536](https://www.geeksforgeeks.org/profile/prateek9536)"> <img src="[https://img.shields.io/badge/GeeksForGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white](https://img.shields.io/badge/GeeksForGeeks-2F8D46?style=for-the-badge\&logo=geeksforgeeks\&logoColor=white)"/> </a>
-
-<a href="[https://x.com/Prateek41863008](https://x.com/Prateek41863008)"> <img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)"/> </a>
-
-<a href="[https://www.instagram.com/prateek___yadav\_\_\_\_/](https://www.instagram.com/prateek___yadav____/)">
-<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>
-</a>
-
-</div>
-
----
+<br>
 
 <div align="center">
 
