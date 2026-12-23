@@ -170,11 +170,11 @@ A full-stack Applicant Tracking System and job portal.
 <br>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/prateek-yadav-2616a6257/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="35" /></a>
-<a href="https://leetcode.com/u/Prateek9536/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="35" /></a>
-<a href="https://www.geeksforgeeks.org/profile/prateek9536" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" width="35" /></a>
-<a href="https://x.com/Prateek41863008" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="35" /></a>
-<a href="https://www.instagram.com/prateek___yadav____/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="35" /></a>
+<a href="https://www.linkedin.com/in/prateek-yadav-2616a6257/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" title="LinkedIn" width="35" /></a>
+<a href="https://leetcode.com/u/Prateek9536/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" title="LeetCode" width="35" /></a>
+<a href="https://www.geeksforgeeks.org/profile/prateek9536" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" title="GeeksForGeeks" width="35" /></a>
+<a href="https://x.com/Prateek41863008" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" title="Twitter" width="35" /></a>
+<a href="https://www.instagram.com/prateek___yadav____/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" title="Instagram" width="35" /></a>
 </p>
 
 <br>
