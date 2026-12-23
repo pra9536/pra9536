@@ -1,6 +1,14 @@
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=1a1a1a&secondaryColor=00d2ff&height=200&section=header&text=%3CPrateek%20Yadav%20/%3E&fontSize=70&fontColor=ffffff&animation=twinkling" width="100%" />
+  <a href="https://3d-portfolio-nav-8975.vercel.app/">
+    <img
+      src="YOUR_WEBSITE_SCREENSHOT_URL"
+      width="100%"
+      alt="Prateek Yadav 3D Portfolio"
+    />
+  </a>
 </p>
+
 
 <div align="center">
 
@@ -79,8 +87,6 @@ An AI-powered healthcare appointment management platform.
 
 `Java` `Spring Boot` `React` `MySQL` `Redis`
 
-<!-- Replace with your actual repository URL -->
-
 [🔗 View Project](https://smart-health-care-system-u3bv.vercel.app/doctors)
 
 </td>
@@ -89,7 +95,6 @@ An AI-powered healthcare appointment management platform.
 ### 💼 HireSphere
 
 A full-stack Applicant Tracking System and job portal.
-\
 
 **Key Features**
 
@@ -104,7 +109,6 @@ A full-stack Applicant Tracking System and job portal.
 
 `Java` `Spring Boot` `MongoDB` `React` `Redux`
 
-<!-- Replace with your actual repository URL -->
 
 [🔗 View Project](https://job-portal-tan-nu.vercel.app/)
 
